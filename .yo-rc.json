@@ -1,0 +1,29 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "no",
+    "baseName": "capstone_test26",
+    "blueprints": [
+      {
+        "name": "generator-jhipster-composite-key-server",
+        "version": "7.0.0"
+      }
+    ],
+    "buildTool": "gradle",
+    "cacheProvider": "no",
+    "clientFramework": "none",
+    "databaseType": "sql",
+    "devDatabaseType": "h2Disk",
+    "enableHibernateCache": false,
+    "enableSwaggerCodegen": false,
+    "entities": ["Customer", "CustomerOrder"],
+    "jhipsterVersion": "8.11.0",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1783233213000,
+    "nativeLanguage": "en",
+    "packageName": "com.dw.agentapp",
+    "prodDatabaseType": "oracle",
+    "skipClient": true,
+    "skipUserManagement": true
+  }
+}

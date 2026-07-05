@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        // gradle-plugin-management-repositories - Add additional entries here
+    }
+    buildscript {
+        repositories {
+            mavenCentral()
+        }
+        dependencies {
+        }
+    }
+    plugins {
+        id 'com.gorylenko.gradle-git-properties' version "${gitPropertiesPluginVersion}"
+        //Gradle-plugin-management-plugins - Add additional entries here
+    }
+}
+rootProject.name = 'capstone-test26'

@@ -1,0 +1,41 @@
+application {
+  config {
+    baseName capstone_test26
+    applicationType monolith
+    packageName com.dw.agentapp
+    authenticationType no
+    databaseType sql
+    prodDatabaseType oracle
+    devDatabaseType h2Disk
+    clientFramework none
+    cacheProvider no
+    enableHibernateCache false
+    enableSwaggerCodegen false
+    languages [en]
+    skipClient true
+    skipUserManagement true
+    buildTool gradle
+  }
+  entities *
+}
+dto * with mapstruct
+service * with serviceClass
+paginate * with pagination
+
+entity Customer(customer) {
+  @id customerId Long
+  createdAt Instant
+  email String
+  firstName String
+  lastName String
+}
+
+entity CustomerOrder(customer_order) {
+  @id orderId Long
+  orderDate Instant
+  status String
+}
+
+relationship ManyToOne {
+  CustomerOrder{customer} to Customer{customerOrders}
+}
